@@ -19,7 +19,7 @@
 * RxSwift, RxCocoa, SnapKit, Alamofire, Firebase Analytics, SWXMLHash, MapKit
 * 링크 : https://apps.apple.com/kr/app/id1495735884
 
-### 5. 지역화폐 안내처 : 지역화폐 활성화를 위해 사용처를 안내해주는 앱
+### 5. 지역화폐 사용처 : 지역화폐 활성화를 위해 사용처를 안내해주는 앱
 * Swift 5.0
 * RxSwift, RxCocoa, SnapKit, Alamofire, Firebase Analytics, SWXMLHash, MapKit
 * 링크 : https://apps.apple.com/kr/app/id1510188258
